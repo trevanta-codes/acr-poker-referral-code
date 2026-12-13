@@ -1,36 +1,34 @@
-# ACR Poker (WPN) referral code: GOLD100 (as of November 2026)
+# GOLD100: ACR Poker referral code with a 100% first deposit bonus up to $2,000
 
-**GOLD100 is the referral code for ACR Poker on the Winning Poker Network.** Type it in the last box of the sign-up form, "Referral Code (Optional)", and the code's offer is 27% daily rakeback.
+Registering with **GOLD100** on ACR Poker gets you a 100% bonus on your first deposit, worth up to $2,000 in bonus funds.
 
-![ACR Poker sign-up form with GOLD100 in the Referral Code (Optional) field](signup-field.png)
+| Code | Offer | Where to enter | Updated |
+|---|---|---|---|
+| GOLD100 | 100% first deposit bonus, up to $2,000 | Referral Code (Optional), account creation form | December 2026 |
 
-## Where do I put GOLD100?
+## Setup in a minute
 
-On the ACR Poker "Create Your Account" form, the final field is "Referral Code (Optional)". Enter the code there before you submit.
+- Open ACR Poker and choose to create an account.
+- Complete nickname, email and password.
+- Use the last box, Referral Code (Optional), and enter `GOLD100`.
+- Submit the form, then deposit at least $25.
 
-## How to join with the code
+## How the bonus pays out
 
-1. Open the ACR Poker sign-up form.
-2. Fill in your details and choose a username.
-3. Go to "Referral Code (Optional)" at the bottom.
-4. Type `GOLD100`.
-5. Create the account.
+Deposit $50 and the bonus matches it with $50 in bonus funds. Those funds are released $1 at a time as you collect 27.5 Award Points, and the 60-day clock starts when the bonus is received.
 
-## What is the rakeback offer?
+## Reference
 
-The offer tied to GOLD100 is 27% daily rakeback. The network's own terms govern how it's paid.
+- Network: Winning Poker Network (ACR Poker is its largest room).
+- Code: G, O, L, D, then 1, 0, 0.
+- Bonus release: $1 per 27.5 Award Points.
+- Audience: new players, 18+.
 
-## Mistakes to avoid
+## Questions
 
-- Leaving the optional box empty because it looks skippable.
-- Typing the letter O instead of zeros.
-- Opening the account and adding the code later.
+**Do I need to deposit first?** Enter the code at sign-up. The welcome bonus starts with your first deposit of $25 or more.
 
-## FAQ
-
-**Is WPN the same as ACR?** ACR Poker is the main site on the Winning Poker Network, and the code goes in during ACR sign-up.
-
-**Promo code or referral code?** Both terms get used; the form calls it a referral code.
+**Is the code case sensitive?** Type it in capitals as written, GOLD100.
 
 ---
-*18+ only. Play responsibly and only where online poker is legal for you. Disclosure: GOLD100 is our referral code; we may earn a reward when it's used.*
+*18+ only. Play responsibly and only where online poker is legal. Disclosure: GOLD100 is our referral code and we may be rewarded when it is used.*
